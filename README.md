@@ -1,3 +1,5 @@
+
+
 # Newspaperjs
 News extraction and scraping. Maximizing the power of [Request](https://github.com/request/request) and [Cheerio](https://github.com/cheeriojs/cheerio). 
 
@@ -33,7 +35,7 @@ Build.getCategoriesUrl('https://www.nytimes.com', ['politics', 'sports', 'techno
     console.log(reason);
 })
 //[
-     'https://www.nytimes.com/pages/politics'
+     'https://www.nytimes.com/pages/politics',
      'https://www.nytimes.com/pages/sports',
      'https://www.nytimes.com/pages/technology'
   ]
